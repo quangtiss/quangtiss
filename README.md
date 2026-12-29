@@ -63,7 +63,7 @@ Coursework and projects across web engineering, database design, mobile developm
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=quangtiss&amp;theme=tokyonight" alt="Top languages by commit" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=quangtiss&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;days=90&amp;point=true" alt="quangtiss — contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=quangtiss&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;days=60" alt="quangtiss — contribution activity graph" width="100%" />
 </p>
 
 Other coursework and experiments — such as early React work in [BKSmart](https://github.com/quangtiss/BKSmart) — live in [my repositories](https://github.com/quangtiss?tab=repositories).
