@@ -65,6 +65,9 @@ Coursework and projects across web engineering, database design, mobile developm
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=quangtiss&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;days=60" alt="quangtiss — contribution activity graph" width="100%" />
 </p>
+<p align="center">
+  <sub>Contribution totals include GitHub's aggregated private contribution counts; PR/issue counts, stars, language shares and commit-hour charts cover public repositories only.</sub>
+</p>
 
 Other coursework and experiments — such as early React work in [BKSmart](https://github.com/quangtiss/BKSmart) — live in [my repositories](https://github.com/quangtiss?tab=repositories).
 
